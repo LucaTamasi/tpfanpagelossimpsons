@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto - Los Simpsons Fan Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<header>
+    <div class="contenedor header-contenido">
+        <div class="logo">Los Simpsons Fan Page</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="personajes.html">Personajes</a></li>
+                <li><a href="episodios.html">Episodios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="contenedor">
+    <section>
+        <h1>Contacto para fans</h1>
+        <p>Completá el formulario para dejar tu comentario sobre la serie.</p>
+
+        <form action="#enviado" method="post" class="form">
+            <label>Nombre:</label>
+            <input type="text" name="nombre" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Personaje favorito:</label>
+            <select name="personaje" required>
+                <option value="">Elegí uno</option>
+                <option>Homero</option>
+                <option>Marge</option>
+                <option>Bart</option>
+                <option>Lisa</option>
+                <option>Maggie</option>
+            </select>
+
+            <label>Mensaje:</label>
+            <textarea name="mensaje" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <div class="contenedor">
+        Formulario de contacto - TP Fan Page
+    </div>
+</footer>
+
+<a href="#top" class="subir">
+    <span class="boton">↑</span>
+</a>
+
+</body>
+</html>
